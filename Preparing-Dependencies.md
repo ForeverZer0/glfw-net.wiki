@@ -1,5 +1,5 @@
 # Native Dependencies
-Since GLFW.NET is only managed bindings around a native library, obviously GLFW will need to be present on the host machine to use it.
+Since GLFW.NET is only managed bindings around a native library, GLFW will obviously need to be present on the host machine to use it.
 
 ## Linux
 Linux installation will vary depending on the package manager used, and which backend windowing system used (X11, Wayland, etc). 
