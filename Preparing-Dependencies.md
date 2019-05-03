@@ -31,4 +31,4 @@ brew install glfw3
 ```
 
 ## Windows
-Windows users do not need to install anything, but will need to distribute the pre-built binaries with their application. The binaries are quite lightweight, and can be [downloaded directly](https://www.glfw.org/download.html) from GLFW's website. There are 32-bit and 64-bit variations, and you will obviously need to target the correct binary your application uses, or resolve dynamically at run-time if targeting `AnyCPU`   
+Windows users do not need to install anything, but will need to distribute the pre-built binaries with their application. The binaries are quite lightweight, and can be [downloaded directly](https://www.glfw.org/download.html) from GLFW's website. There are 32-bit and 64-bit variations, and you will obviously need to target the correct binary the architecture your application uses, or resolve dynamically at run-time if targeting `AnyCPU`   
